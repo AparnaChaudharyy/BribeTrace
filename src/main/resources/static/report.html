@@ -1,150 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Report an Incident | BribeTrace</title>
-    <link rel="stylesheet" href="report.css">
-    <link rel="stylesheet" href="theme.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Report an Incident | BribeTrace</title>
+<link rel="stylesheet" href="report.css"><link rel="stylesheet" href="theme.css">
 </head>
 <body>
-
-    <!-- Navigation -->
-    <nav class="navbar">
-        <a href="index.html" class="logo">Bribe<span>Trace</span></a>
-        <a href="index.html" class="back-link">← Back to Home</a>
-    </nav>
-
-    <!-- Main Form Section -->
-    <main class="report-container">
-
-        <div class="form-heading">
-            <span class="tag">YOUR VOICE MATTERS</span>
-            <h1>Report an Incident</h1>
-            <p>
-                Share your experience to help identify patterns of bribery
-                and promote transparency. Please provide accurate information.
-            </p>
-        </div>
-
-        <form id="reportForm">
-
-            <!-- Sector -->
-            <div class="form-group">
-                <label for="sector">Sector <span>*</span></label>
-                <select id="sector" name="sector" required>
-                    <option value="">Select a sector</option>
-                    <option value="Government Office">Government Office</option>
-                    <option value="Education">Education</option>
-                    <option value="Healthcare">Healthcare</option>
-                    <option value="Police">Police</option>
-                    <option value="Transportation">Transportation</option>
-                    <option value="Municipal Services">Municipal Services</option>
-                    <option value="Other">Other</option>
-                </select>
-            </div>
-
-            <!-- Bribe Type -->
-            <div class="form-group">
-                <label for="bribeType">Type of Bribery <span>*</span></label>
-                <select id="bribeType" name="bribeType" required>
-                    <option value="">Select bribery type</option>
-                    <option value="Demanded">Bribe Demanded</option>
-                    <option value="Paid">Bribe Paid</option>
-                    <option value="Facilitated">Bribe Facilitated</option>
-                    <option value="Other">Other</option>
-                </select>
-            </div>
-
-            <!-- Location -->
-            <div class="form-group">
-                <label for="location">Incident Location <span>*</span></label>
-                <input
-                    type="text"
-                    id="location"
-                    name="location"
-                    placeholder="Enter city, district or area"
-                    maxlength="150"
-                    required>
-            </div>
-
-            <!-- Amount -->
-            <div class="form-group">
-                <label for="amount">Bribe Amount (₹)</label>
-                <input
-                    type="number"
-                    id="amount"
-                    name="amount"
-                    placeholder="Enter amount, if known"
-                    min="0"
-                    step="0.01">
-            </div>
-
-            <!-- Incident Date -->
-            <div class="form-group">
-                <label for="incidentDate">Date of Incident <span>*</span></label>
-                <input
-                    type="date"
-                    id="incidentDate"
-                    name="incidentDate"
-                    required>
-            </div>
-
-            <!-- Description -->
-            <div class="form-group">
-                <label for="description">Incident Description <span>*</span></label>
-                <textarea
-                    id="description"
-                    name="description"
-                    rows="6"
-                    placeholder="Describe what happened. Avoid including personal information..."
-                    required></textarea>
-            </div>
-
-            <!-- Anonymous Option -->
-            <div class="anonymous-box">
-                <input
-                    type="checkbox"
-                    id="anonymous"
-                    name="anonymous"
-                    checked>
-
-                <label for="anonymous">
-                    <strong>Submit Anonymously</strong>
-                    <small>
-                        Your identity will not be requested by this form.
-                    </small>
-                </label>
-            </div>
-
-            <!-- Notice -->
-            <div class="privacy-notice">
-                <strong>Privacy Notice</strong>
-                <p>
-                    Do not include names, phone numbers, addresses or other
-                    personally identifying information in your description.
-                    Submit only information you believe to be accurate.
-                </p>
-            </div>
-
-            <!-- Submit -->
-            <button type="submit" class="submit-btn">
-                Submit Report →
-            </button>
-
-            <p class="form-note">
-                Required fields are marked with *
-            </p>
-
-        </form>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <p>© 2026 BribeTrace. Building a culture of transparency.</p>
-    </footer>
-<script src="theme.js"></script>
-<script src="report.js"></script>
-</body>
-</html>
+<nav class="navbar"><a href="index.html" class="logo">Bribe<span>Trace</span></a><a href="index.html" class="back-link">← Back to Home</a></nav>
+<main class="report-container">
+<div class="form-heading"><span class="tag">YOUR VOICE MATTERS</span><h1>Report an Incident</h1>
+<p>Share your experience to help identify patterns of bribery and promote transparency. Please provide accurate information.</p></div>
+<form id="reportForm">
+<div class="form-group"><label for="sector">Sector <span>*</span></label><select id="sector" required><option value="">Select a sector</option><option>Government Office</option><option>Education</option><option>Healthcare</option><option>Police</option><option>Transportation</option><option>Municipal Services</option><option>Other</option></select></div>
+<div class="form-group"><label for="bribeType">Type of Bribery <span>*</span></label><select id="bribeType" required><option value="">Select bribery type</option><option value="Demanded">Bribe Demanded</option><option value="Paid">Bribe Paid</option><option value="Facilitated">Bribe Facilitated</option><option value="Other">Other</option></select></div>
+<div class="form-group"><label for="location">Incident Location <span>*</span></label><input id="location" maxlength="150" placeholder="Enter city, district or area" required></div>
+<div class="form-group"><label for="amount">Bribe Amount (₹)</label><input type="number" id="amount" min="0" step="0.01" placeholder="Enter amount, if known"></div>
+<div class="form-group"><label for="incidentDate">Date of Incident <span>*</span></label><input type="date" id="incidentDate" required></div>
+<div class="form-group"><label for="description">Incident Description <span>*</span></label><textarea id="description" rows="6" placeholder="Describe what happened. Avoid including personal information..." required></textarea></div>
+<section class="evidence-section">
+<h2>Supporting Evidence <span>(Optional)</span></h2><p>Attach photos, audio recordings, or videos related to this report. Up to 3 files, 20 MB each.</p>
+<label class="evidence-picker" for="evidenceFiles"><span class="upload-icon">＋</span><strong>Choose evidence files</strong><small>JPG, PNG, WEBP · MP3, WAV, M4A · MP4, WEBM, MOV</small></label>
+<input id="evidenceFiles" type="file" accept=".jpg,.jpeg,.png,.webp,.mp3,.wav,.m4a,.mp4,.webm,.mov" multiple hidden>
+<div id="evidencePreview" class="evidence-preview"></div>
+<p class="evidence-warning">Only upload material you have the right to share. Avoid exposing private details of other people. Files are stored with the report and may be accessible through this project's evidence endpoint; this prototype does not include user authentication or private reviewer access.</p>
+</section>
+<div class="anonymous-box"><input type="checkbox" id="anonymous" checked><label for="anonymous"><strong>Submit Anonymously</strong><small>Your identity will not be requested by this form.</small></label></div>
+<div class="privacy-notice"><strong>Privacy Notice</strong><p>Do not include names, phone numbers, addresses or other personally identifying information in your description. Submit only information you believe to be accurate. An attachment is supporting material, not proof that an allegation is true.</p></div>
+<button type="submit" class="submit-btn" id="submitButton">Submit Report →</button><p class="form-note">Required fields are marked with *</p><p id="formStatus" role="status"></p>
+</form></main>
+<footer class="footer"><p>© 2026 BribeTrace. Building a culture of transparency.</p></footer>
+<script src="theme.js"></script><script src="report.js"></script>
+</body></html>
